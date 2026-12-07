@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Naslov -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/naslov_trgovina"
+        android:textColor="@color/temno_modra"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <!-- Podnaslov s številom ur -->
+    <TextView
+        android:id="@+id/txtPodnaslov"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/siva"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Seznam ur: 0dp + weight 1 = zasede preostanek zaslona -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewUre"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

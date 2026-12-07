@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trgovina z urami</string>
+
+    <!-- ===== Glavni zaslon (MainActivity) ===== -->
+    <string name="naslov_trgovina">Trgovina z urami</string>
+    <string name="podnaslov_trgovina">V ponudbi imamo %1$d ur. Klikni na uro za nakup.</string>
+    <string name="cena">%1$.2f €</string>
+    <string name="toast_izbral">Izbral si: %1$s</string>
+    <string name="toast_iz_obvestila">Odprto iz obvestila. Tvoja ura je že na poti!</string>
+
+    <!-- ===== Zaslon za nakup (NakupActivity) ===== -->
+    <string name="naslov_nakup">Nakup ure</string>
+    <string name="osnovna_cena">Osnovna cena: %1$.2f €</string>
+    <string name="hint_ime">Ime in priimek kupca</string>
+
+    <!-- RadioButton -->
+    <string name="naslov_pascek">Izberi pašček:</string>
+    <string name="pascek_usnjen">Usnjen</string>
+    <string name="pascek_silikonski">Silikonski</string>
+    <string name="pascek_kovinski">Kovinski (+25 €)</string>
+
+    <!-- CheckBox -->
+    <string name="naslov_dodatki">Izberi dodatke:</string>
+    <string name="check_embalaza">Darilna embalaža (+5 €)</string>
+    <string name="check_graviranje">Graviranje (+15 €)</string>
+    <string name="check_garancija">Podaljšana garancija (+20 €)</string>
+    <string name="dodatek_embalaza">darilna embalaža</string>
+    <string name="dodatek_graviranje">graviranje</string>
+    <string name="dodatek_garancija">podaljšana garancija</string>
+    <string name="brez_dodatkov">brez dodatkov</string>
+
+    <!-- Spinner -->
+    <string name="naslov_dostava">Izberi dostavo:</string>
+    <string name="dostava_osebno">Osebni prevzem v trgovini</string>
+    <string name="dostava_posta">Pošta Slovenije</string>
+    <string name="dostava_hitra">Hitra dostava</string>
+    <string name="cena_dostave">Cena dostave: %1$.2f €</string>
+
+    <!-- Gumbi -->
+    <string name="btn_kupi">Kupi</string>
+    <string name="btn_pocisti">Počisti</string>
+    <string name="btn_nazaj">Nazaj v trgovino</string>
+
+    <!-- Toast sporočila in napake -->
+    <string name="napaka_ime">Ime je obvezno.</string>
+    <string name="toast_prazno">Najprej vnesi ime.</string>
+    <string name="toast_izberi_pascek">Izberi pašček.</string>
+    <string name="toast_nakup">Nakup uspešen! Hvala, %1$s.</string>
+    <string name="toast_pocisceno">Obrazec je počiščen.</string>
+    <string name="toast_ni_dovoljenja">Dovoljenje za obvestila je zavrnjeno.</string>
+
+    <!-- Povzetek nakupa -->
+    <string name="povzetek">Kupec: %1$s\nUra: %2$s\nPašček: %3$s\nDodatki: %4$s\nDostava: %5$s\n\nSkupaj: %6$.2f €</string>
+
+    <!-- ===== Obvestilo (Notification) ===== -->
+    <string name="kanal_ime">Naročila</string>
+    <string name="kanal_opis">Obvestila o oddanih naročilih.</string>
+    <string name="obvestilo_naslov">Hvala za nakup, %1$s!</string>
+    <string name="obvestilo_besedilo">Ura %1$s (%2$.2f €) je na poti k tebi.</string>
+</resources>

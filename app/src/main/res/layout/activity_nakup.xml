@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Naslov -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/naslov_nakup"
+            android:textColor="@color/temno_modra"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <!-- Izbrana ura (podatki pridejo iz Intenta) -->
+        <TextView
+            android:id="@+id/txtIzbranaUra"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/temno_modra"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:id="@+id/txtOsnovnaCena"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/siva"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <!-- EditText: ime kupca -->
+        <EditText
+            android:id="@+id/editIme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_ime"
+            android:inputType="textPersonName"
+            android:singleLine="true" />
+
+        <!-- RadioButton: pašček -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/naslov_pascek"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp" />
+
+        <RadioGroup
+            android:id="@+id/groupPascek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/radioUsnjen"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/pascek_usnjen" />
+
+            <RadioButton
+                android:id="@+id/radioSilikonski"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/pascek_silikonski" />
+
+            <RadioButton
+                android:id="@+id/radioKovinski"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/pascek_kovinski" />
+
+        </RadioGroup>
+
+        <!-- CheckBox: dodatki -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/naslov_dodatki"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp" />
+
+        <CheckBox
+            android:id="@+id/checkEmbalaza"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/check_embalaza" />
+
+        <CheckBox
+            android:id="@+id/checkGraviranje"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/check_graviranje" />
+
+        <CheckBox
+            android:id="@+id/checkGarancija"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/check_garancija" />
+
+        <!-- Spinner: dostava -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/naslov_dostava"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp" />
+
+        <Spinner
+            android:id="@+id/spinnerDostava"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/txtCenaDostave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/siva"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp" />
+
+        <!-- Gumba drug ob drugem: vodoraven LinearLayout znotraj navpičnega -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="24dp">
+
+            <Button
+                android:id="@+id/btnKupi"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/temno_modra"
+                android:textColor="@color/bela"
+                android:text="@string/btn_kupi" />
+
+            <Button
+                android:id="@+id/btnPocisti"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/btn_pocisti" />
+
+        </LinearLayout>
+
+        <!-- Povzetek nakupa -->
+        <TextView
+            android:id="@+id/txtPovzetek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/temno_modra"
+            android:textSize="16sp"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnNazaj"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_nazaj"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>
